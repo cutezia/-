@@ -1,4 +1,4 @@
-# 페이지 설정
+import streamlit as st
 st.set_page_config(page_title="연애 코칭 앱", page_icon="💌")
 
 # 제목
