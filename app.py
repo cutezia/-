@@ -1,31 +1,3 @@
-
-
-GitHub에 올려서 Streamlit Community Cloud로 배포할 챗봇을 만들어줘.
-주제는 연애상담이야. (다른 주제로도 바꿔도 됨)
-모델은 gemini-2.5-flash-lite 사용
-API 키는 secrets로 불러오기
-채팅 기록 유지, 오류 처리 포함
-app.py랑 requirements.txt 내용 알려줘
-Secrets에 넣을 키 형식도 알려줘
-
-빠른 답변
-좋아. Streamlit Community Cloud에 바로 올릴 수 있는 연애상담 챗봇 예제를 만들어줄게.
-
-기능:
-
-Gemini 2.5 Flash Lite 사용
-
-API Key는 Streamlit Secrets 사용
-
-채팅 기록 유지 (st.session_state)
-
-오류 처리 포함
-
-ChatGPT 스타일 UI
-
-GitHub 업로드 후 바로 배포 가능
-
-app.py
 import streamlit as st
 from google import genai
 
